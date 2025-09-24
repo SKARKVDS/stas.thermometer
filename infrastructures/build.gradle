@@ -1,0 +1,10 @@
+plugins {
+    id 'java-library'
+    id 'helmo-common-conventions'
+}
+dependencies {
+    implementation project(':domains')
+    implementation 'mysql:mysql-connector-java:8.0.33'
+    implementation group: 'net.sf.jopt-simple', name: 'jopt-simple', version: '4.7'
+    implementation 'org.xerial:sqlite-jdbc:3.30.1'
+}
